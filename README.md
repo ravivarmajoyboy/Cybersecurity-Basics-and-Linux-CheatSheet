@@ -1,7 +1,7 @@
 # Cybersecurity Basics and Linux CheatSheet
 # Cybersecurity & Linux Notes
 
-This repository contains learning notes.
+This repo contains learning notes.
 
 ## Topics
 
